@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run java",
+			"type": "shell",
+			"command": "javac StudentManagementSystem.java && java StudentManagementSystem",
+			"group": "build"
+		},
+		{
+			"label": "run java",
+			"type": "shell",
+			"command": "javac StudentManagementSystem.java ; java StudentManagementSystem",
+			"group": "build"
+		}
+	]
+}
